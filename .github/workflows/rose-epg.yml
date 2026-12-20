@@ -1,6 +1,7 @@
 # .github/workflows/rose-epg.yml
-# Extracts Cartoon Network Arabic's XMLTV block from epgshare01's ALL_SOURCES1 file
-# once an hour and commits the small result. Apps Script reads the raw file from GitHub.
+# Extracts the XMLTV block of each channel the Rose bot reads from epgshare01's
+# ALL_SOURCES1 file once an hour and commits the small results. Apps Script reads
+# the raw files from GitHub.
 name: rose-epg
 on:
   schedule:
@@ -20,16 +21,16 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Extract CN.Arabic.ae
+      - name: Extract CN.Arabic.ae and Nat.Geo.Abu.Dhabi.HD.ae
         run: python rose-epg-extract.py
       - name: Commit if changed
         run: |
           git config user.name "rose-epg-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add cn_arabic.xml
+          git add cn_arabic.xml nat_geo.xml
           if git diff --staged --quiet; then
             echo "no change"
           else
-            git commit -m "cn_arabic.xml $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            git commit -m "epg $(date -u +%Y-%m-%dT%H:%M:%SZ)"
             git push
           fi
