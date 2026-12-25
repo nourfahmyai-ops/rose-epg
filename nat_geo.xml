@@ -6,216 +6,26 @@
     <icon src="https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/ecl-1409155.png" />
     <url>http://www.sat.tv</url>
   </channel>
-<programme start="20261224003000 +0000" stop="20261224011500 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
-    <title lang="en">Lost Treasures Of Arabia: Ancient City Of Dadan</title>
-    <desc lang="en">History A group of international archaeologists is striving to unravel the mystery of the ancient city of Dadan in northwestern Arabia, currently known as Saudi Arabia.</desc>
-    <category lang="en">Culture</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6194.svg" />
-  </programme>
-<programme start="20261224011500 +0000" stop="20261224020000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
-    <title lang="en">World's Greatest Train Journeys From Above</title>
-    <desc lang="en">Sometimes, the train becomes more than just a traditional means of transportation, as it goes beyond its limits to the horizons of a unique experience for passengers and travelers.</desc>
-    <date>2022</date>
-    <category lang="en">Documentary</category>
-    <category lang="en">Travels</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-517876.jpg" />
-  </programme>
-<programme start="20261224020000 +0000" stop="20261224024500 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
-    <title lang="en">Lost Temple Of The Inca</title>
-    <desc lang="en">History Environmental scientist Preston Sowell ventures on an extraordinary quest to uncover the secrets of one of the Inca Empire's most elusive temples and piece together the fascinating history of a sacred site lost to time.</desc>
-    <category lang="en">Culture</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6194.svg" />
-  </programme>
-<programme start="20261224024500 +0000" stop="20261224033000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
-    <title lang="en">Car SOS</title>
-    <desc lang="en">Documentary Fuzz and Tim, the dynamic duo of automotive restoration, embark on a thrilling journey to breathe new life into classic cars. With unwavering passion and boundless creativity, they transform forgotten relics into stunning automotive masterpieces. Fuzz Townshend, Tim Shaw.</desc>
-    <category lang="en">Game</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-221917.jpg" />
-  </programme>
-<programme start="20261224033000 +0000" stop="20261224043000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
-    <title lang="en">Ultimate Supercar</title>
-    <desc lang="en">Motor Sports As the automotive industry shifts towards sustainable solutions, even the most legendary car brands are racing to develop high-performance electric vehicles that redefine the future of driving.</desc>
-    <category lang="en">Documentary</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-317357.jpg" />
-  </programme>
-<programme start="20261224043000 +0000" stop="20261224051500 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
-    <title lang="en">Lost Treasures Of Egypt</title>
-    <desc lang="en">History Egypt's ancient history still hides thousands of secrets that have yet to be discovered. An enthusiastic team of Egyptologists and archaeologists heads to Egypt on a quest to peel the layers of mystery from this astounding civilization.</desc>
-    <category lang="en">Culture</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-219615.jpg" />
-  </programme>
-<programme start="20261224051500 +0000" stop="20261224060000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
-    <title lang="en">Disaster Autopsy</title>
-    <desc lang="en">Investigation Uncover the hidden truths behind devastating disasters with expert analysis and stunning 3D graphics, exploring the unexpected causes behind these catastrophic events.</desc>
-    <category lang="en">Documentary</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-2571767.jpg" />
-  </programme>
-<programme start="20261224060000 +0000" stop="20261224064500 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
-    <title lang="en">Legendary Catch</title>
-    <desc lang="en">People Not all fish are meant to be eaten or considered delicious; some are far from ordinary and can be terrifying. Yet these are exactly the creatures that legendary fisherman Carter Andrews is determined to seek out, track down, and catch.</desc>
-    <category lang="en">Documentary</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
-  </programme>
-<programme start="20261224064500 +0000" stop="20261224073000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
-    <title lang="en">Car SOS</title>
-    <desc lang="en">Documentary Fuzz and Tim, the dynamic duo of automotive restoration, embark on a thrilling journey to breathe new life into classic cars. With unwavering passion and boundless creativity, they transform forgotten relics into stunning automotive masterpieces. Fuzz Townshend, Tim Shaw.</desc>
-    <category lang="en">Game</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-221917.jpg" />
-  </programme>
-<programme start="20261224073000 +0000" stop="20261224081500 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
-    <title lang="en">Ultimate Supercar</title>
-    <desc lang="en">Motor Sports As the automotive industry shifts towards sustainable solutions, even the most legendary car brands are racing to develop high-performance electric vehicles that redefine the future of driving.</desc>
-    <category lang="en">Documentary</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-317357.jpg" />
-  </programme>
-<programme start="20261224081500 +0000" stop="20261224090000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
-    <title lang="en">Lost Temple Of The Inca</title>
-    <desc lang="en">History Environmental scientist Preston Sowell ventures on an extraordinary quest to uncover the secrets of one of the Inca Empire's most elusive temples and piece together the fascinating history of a sacred site lost to time.</desc>
-    <category lang="en">Culture</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6194.svg" />
-  </programme>
-<programme start="20261224090000 +0000" stop="20261224094500 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
-    <title lang="en">Lost Treasures Of Egypt</title>
-    <desc lang="en">History Egypt's ancient history still hides thousands of secrets that have yet to be discovered. An enthusiastic team of Egyptologists and archaeologists heads to Egypt on a quest to peel the layers of mystery from this astounding civilization.</desc>
-    <category lang="en">Culture</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-219615.jpg" />
-  </programme>
-<programme start="20261224094500 +0000" stop="20261224103000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
-    <title lang="en">Disaster Autopsy</title>
-    <desc lang="en">Investigation Uncover the hidden truths behind devastating disasters with expert analysis and stunning 3D graphics, exploring the unexpected causes behind these catastrophic events.</desc>
-    <category lang="en">Documentary</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-2571767.jpg" />
-  </programme>
-<programme start="20261224103000 +0000" stop="20261224111500 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
-    <title lang="en">When Sharks Attack</title>
-    <desc lang="en">Travels Roaming all over the globe to study the reasons for the increased shark attacks over the last 50 years, because those fearsome creatures don't attack for no reason.</desc>
-    <category lang="en">Documentary</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-780276.jpg" />
-  </programme>
-<programme start="20261224111500 +0000" stop="20261224120000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
-    <title lang="en">Lost Treasures Of Arabia: Ancient City Of Dadan</title>
-    <desc lang="en">History A group of international archaeologists is striving to unravel the mystery of the ancient city of Dadan in northwestern Arabia, currently known as Saudi Arabia.</desc>
-    <category lang="en">Culture</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6194.svg" />
-  </programme>
-<programme start="20261224120000 +0000" stop="20261224123000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
-    <title lang="en">Made In UAE</title>
-    <desc lang="en">Technology A group of young Emirati entrepreneurs shares their success stories in developing their businesses, highlighting the obstacles and challenges they faced and how they overcame them with willpower and determination.</desc>
-    <category lang="en">Documentary</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
-  </programme>
-<programme start="20261224123000 +0000" stop="20261224130500 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
-    <title lang="en">Etihad Museum</title>
-    <desc lang="en">, when the 6 emirates united to be a powerful country.</desc>
-    <date>1971</date>
-    <category lang="en">Culture</category>
-    <category lang="en">History An amazing journey to know more about the United Arab Emirates' history since it was small tribal settlements until</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6194.svg" />
-  </programme>
-<programme start="20261224130500 +0000" stop="20261224140000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
-    <title lang="en">Beyond The Blue</title>
-    <desc lang="en">Biography Follows twelve filmmakers from North Carolina on their personal and artistic journeys as they push past challenges and venture beyond the unexplored to inspire the world with their films.</desc>
-    <category lang="en">Documentary</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
-  </programme>
-<programme start="20261224140000 +0000" stop="20261224144500 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
-    <title lang="en">A Desert Wonder</title>
-    <desc lang="en">Culture Exploring the behind-the-scenes journey of the construction of BEEAH Headquarters, an iconic architectural masterpiece rising from the desert landscape, designed by the world-renowned architect Zaha Hadid.</desc>
-    <category lang="en">Documentary</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
-  </programme>
-<programme start="20261224144500 +0000" stop="20261224153000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
-    <title lang="en">World's Greatest Train Journeys From Above</title>
-    <desc lang="en">Sometimes, the train becomes more than just a traditional means of transportation, as it goes beyond its limits to the horizons of a unique experience for passengers and travelers.</desc>
-    <date>2022</date>
-    <category lang="en">Documentary</category>
-    <category lang="en">Travels</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-517876.jpg" />
-  </programme>
-<programme start="20261224153000 +0000" stop="20261224160000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
-    <title lang="en">Made In A Day</title>
-    <desc lang="en">Technology Since the manufacturing revolution, the world has rapidly evolved through the rise of dominant industries; steel, oil, auto, tech, and more, each reshaping economies and societies with stories of innovation and transformation.</desc>
-    <category lang="en">Documentary</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-202742.jpg" />
-  </programme>
-<programme start="20261224160000 +0000" stop="20261224170000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
-    <title lang="en">Heartland Docs, Dvm</title>
-    <desc lang="en">Medecine A heartfelt journey of Ben and Erin, two passionate veterinarians whose love for animals drives them to make a meaningful difference every day on the open plains of Nebraska, where country living meets compassionate care.</desc>
-    <category lang="en">Lifestyle</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-1901088.jpg" />
-  </programme>
-<programme start="20261224170000 +0000" stop="20261224180000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
-    <title lang="en">Car SOS</title>
-    <desc lang="en">Documentary Fuzz and Tim, the dynamic duo of automotive restoration, embark on a thrilling journey to breathe new life into classic cars. With unwavering passion and boundless creativity, they transform forgotten relics into stunning automotive masterpieces. Fuzz Townshend, Tim Shaw.</desc>
-    <category lang="en">Game</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-221917.jpg" />
-  </programme>
-<programme start="20261224180000 +0000" stop="20261224190000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
-    <title lang="en">Ultimate Supercar</title>
-    <desc lang="en">Motor Sports As the automotive industry shifts towards sustainable solutions, even the most legendary car brands are racing to develop high-performance electric vehicles that redefine the future of driving.</desc>
-    <category lang="en">Documentary</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-317357.jpg" />
-  </programme>
-<programme start="20261224190000 +0000" stop="20261224200000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
-    <title lang="en">Air Crash Investigation</title>
-    <desc lang="en">History Reliving the harrowing tales of aviation disasters, exploring the incredible stories of survival, the devastating consequences, and the lessons learned from these tragic events.</desc>
-    <category lang="en">Culture</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-108681.jpg" />
-  </programme>
-<programme start="20261224200000 +0000" stop="20261224204500 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
-    <title lang="en">Heartland Docs, Dvm</title>
-    <desc lang="en">Medecine A heartfelt journey of Ben and Erin, two passionate veterinarians whose love for animals drives them to make a meaningful difference every day on the open plains of Nebraska, where country living meets compassionate care.</desc>
-    <category lang="en">Lifestyle</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-1901088.jpg" />
-  </programme>
-<programme start="20261224204500 +0000" stop="20261224213000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
-    <title lang="en">Car SOS</title>
-    <desc lang="en">Documentary Fuzz and Tim, the dynamic duo of automotive restoration, embark on a thrilling journey to breathe new life into classic cars. With unwavering passion and boundless creativity, they transform forgotten relics into stunning automotive masterpieces. Fuzz Townshend, Tim Shaw.</desc>
-    <category lang="en">Game</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-221917.jpg" />
-  </programme>
-<programme start="20261224213000 +0000" stop="20261224221500 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
-    <title lang="en">Ultimate Supercar</title>
-    <desc lang="en">Motor Sports As the automotive industry shifts towards sustainable solutions, even the most legendary car brands are racing to develop high-performance electric vehicles that redefine the future of driving.</desc>
-    <category lang="en">Documentary</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-317357.jpg" />
-  </programme>
-<programme start="20261224221500 +0000" stop="20261224230000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
-    <title lang="en">Air Crash Investigation</title>
-    <desc lang="en">History Reliving the harrowing tales of aviation disasters, exploring the incredible stories of survival, the devastating consequences, and the lessons learned from these tragic events.</desc>
-    <category lang="en">Culture</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-108681.jpg" />
-  </programme>
-<programme start="20261224230000 +0000" stop="20261224234500 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
-    <title lang="en">Border Protection Spain</title>
-    <desc lang="en">Technology A Spanish Coast Guard team embarks on a dangerous mission to protect their country's maritime borders from smugglers, illegal immigrants, and other threats.</desc>
-    <category lang="en">Documentary</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-786372.jpg" />
-  </programme>
-<programme start="20261224234500 +0000" stop="20261225003000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
-    <title lang="en">Africa: Earth's Wild Home</title>
-    <desc lang="en">Animals From the vast deserts to the dense forests and open savannas, Africa is home to some of the most diverse landscapes. Each environment presents its challenges, shaping the behavior, appearance, and survival of the incredible wildlife that inhabits it.</desc>
-    <category lang="en">Documentary</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
-  </programme>
 <programme start="20261225003000 +0000" stop="20261225011500 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
-    <title lang="en">Lost Cities With Albert Lin</title>
-    <desc lang="en">Albert Lin, an explorer, cooperates with hi-tech archaeologists to discover beneath-the-earth worlds by using advanced technologies and 3D scanning, re-creating past stories and uncovering numerous mysteries. Mike Slee.</desc>
-    <date>2019</date>
-    <category lang="en">Culture</category>
-    <category lang="en">History</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6194.svg" />
+    <title lang="en">Savage Kingdom</title>
+    <desc lang="en">In an instinctive struggle for survival, the predators of the animal kingdom battle among themselves to assert their authority over the wilds and ensure a way to survive in a land of scarce resources. Charles Dance.</desc>
+    <date>2016</date>
+    <category lang="en">Documentary</category>
+    <category lang="en">Nature</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
   </programme>
 <programme start="20261225011500 +0000" stop="20261225020000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
-    <title lang="en">Rome Underground</title>
-    <desc lang="en">Investigation During excavation for a new metro line in historic Rome, workers uncover ancient secrets, inspiring archaeologists and explorers to reveal their beauty and mystery to the world.</desc>
+    <title lang="en">OceanXplorers</title>
+    <desc lang="en">Sciences An exciting and risky adventure aboard a scientific research ship, which explores the secrets of the stations, especially those that no one knows about.</desc>
     <category lang="en">Documentary</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
   </programme>
 <programme start="20261225020000 +0000" stop="20261225024500 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
-    <title lang="en">Egypt's Sun King</title>
-    <desc lang="en">History A team of archaeologists sets out to discover new tombs in the Valley of the Kings, unearthing a body from Tutankhamun's tomb, and nearby, another astonishing discovery no one expected.</desc>
+    <title lang="en">Ocean Wreck Investigation</title>
+    <desc lang="en">With the latest technologies, marine experts, investigators, and archaeologists dig deeper into the seas, searching for shipwrecks to tell the stories of many disasters. Rod Macdonald, Raj Ghatak.</desc>
+    <date>2021</date>
     <category lang="en">Culture</category>
+    <category lang="en">History</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6194.svg" />
   </programme>
 <programme start="20261225024500 +0000" stop="20261225033000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
@@ -225,44 +35,46 @@
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
   </programme>
 <programme start="20261225033000 +0000" stop="20261225041500 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
-    <title lang="en">Colosseum</title>
-    <desc lang="en">Since its construction, the Colosseum has stood as a witness to the grandeur of the Roman Empire, echoing tales of emperors and gladiators until the Empire's fall. Josh Taylor, Ian Beattie.</desc>
-    <date>2022</date>
-    <category lang="en">Documentary</category>
-    <category lang="en">Action</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
-  </programme>
-<programme start="20261225041500 +0000" stop="20261225051500 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
-    <title lang="en">Everest: The Greatest Mystery</title>
-    <desc lang="en">Nature To understand how much climate change affects mountains, some professional experts determine to go on a mission to Everest. They try to find the answer to their confusing questions while exploring the mountain system.</desc>
+    <title lang="en">Ultimate Space Telescope</title>
+    <desc lang="en">Sciences By capturing incredibly detailed and high-resolution images of distant celestial objects, NASA's new Nova telescope is enabling scientists to make groundbreaking discoveries.</desc>
     <category lang="en">Documentary</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
   </programme>
-<programme start="20261225051500 +0000" stop="20261225060100 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
-    <title lang="en">Ultimate Survival Alaska</title>
-    <desc lang="en">-mile journey to take the ultimate test of survival across one of the most brutal arctic conditions. It's an epic competition series where the only prize is survival.</desc>
-    <date>3000</date>
-    <category lang="en">Documentary</category>
-    <category lang="en">Nature Eight tough outdoor adventurers on a</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+<programme start="20261225041500 +0000" stop="20261225050000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
+    <title lang="en">Kingdom Of The Mummies</title>
+    <desc lang="en">History Led by Dr. Ramadan Hussein, archaeologists uncovered an intact burial complex beneath Egypt's oldest pyramids, revealing the world's earliest known Egyptian funeral parlour and reshaping views of mummification.</desc>
+    <category lang="en">Culture</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6194.svg" />
   </programme>
-<programme start="20261225060100 +0000" stop="20261225062500 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
-    <title lang="en">Made In UAE</title>
-    <desc lang="en">Technology A group of young Emirati entrepreneurs shares their success stories in developing their businesses, highlighting the obstacles and challenges they faced and how they overcame them with willpower and determination.</desc>
+<programme start="20261225050000 +0000" stop="20261225055000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
+    <title lang="en">World's Deadliest Compilations</title>
+    <desc lang="en">Nature Nature has awe-inspiring, deadly creatures. National Geographic's team reveals the planet's most dangerous animals, from great white sharks and lions to venomous cobras and spiders.</desc>
     <category lang="en">Documentary</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
   </programme>
-<programme start="20261225062500 +0000" stop="20261225074500 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
-    <title lang="en">Blink</title>
-    <desc lang="en">People Despite their children suffering from a rare eye disease, their family decide not to give up; they seek to enjoy life on different exceptional journeys where they see the beauty of the world around them as much as possible.</desc>
+<programme start="20261225055000 +0000" stop="20261225061500 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
+    <title lang="en">The Incredible Pol Farm</title>
+    <desc lang="en">Nature Three generations of the Pol family join forces to grow their empire and tackle their biggest challenge yet: building a working family farm from 350 acres of wild land.</desc>
     <category lang="en">Documentary</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+<programme start="20261225061500 +0000" stop="20261225070000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
+    <title lang="en">Europe's Wild Marvels</title>
+    <desc lang="en">Animals A breathtaking journey across Europe's wild landscapes, from the Arctic to the Mediterranean, to discover extraordinary wildlife and breathtaking natural wonders.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+<programme start="20261225070000 +0000" stop="20261225074500 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
+    <title lang="en">Europe From Above</title>
+    <desc lang="en">Nature An unprecedented, fascinating aerial journey in Europe to enjoy different sightseeing and landscapes and learn more about other cultures, traditions, and the latest developments in each European country.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-186185.jpg" />
   </programme>
 <programme start="20261225074500 +0000" stop="20261225083000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
-    <title lang="en">Lost Treasures Of Egypt</title>
-    <desc lang="en">History Egypt's ancient history still hides thousands of secrets that have yet to be discovered. An enthusiastic team of Egyptologists and archaeologists heads to Egypt on a quest to peel the layers of mystery from this astounding civilization.</desc>
-    <category lang="en">Culture</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-219615.jpg" />
+    <title lang="en">Building Impossible With Daniel Ashville</title>
+    <desc lang="en">Technology Daniel Ashville embarks on a new building adventure, traveling around the globe to assist engineering teams in different countries and oversee the final touches of the most diverse and distinctive buildings. Daniel Ashville.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
   </programme>
 <programme start="20261225083000 +0000" stop="20261225091500 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
     <title lang="en">Europe's Great Wilderness</title>
@@ -271,50 +83,50 @@
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
   </programme>
 <programme start="20261225091500 +0000" stop="20261225100000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
-    <title lang="en">Colosseum</title>
-    <desc lang="en">Since its construction, the Colosseum has stood as a witness to the grandeur of the Roman Empire, echoing tales of emperors and gladiators until the Empire's fall. Josh Taylor, Ian Beattie.</desc>
-    <date>2022</date>
+    <title lang="en">Ultimate Space Telescope</title>
+    <desc lang="en">Sciences By capturing incredibly detailed and high-resolution images of distant celestial objects, NASA's new Nova telescope is enabling scientists to make groundbreaking discoveries.</desc>
     <category lang="en">Documentary</category>
-    <category lang="en">Action</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
   </programme>
-<programme start="20261225100000 +0000" stop="20261225102100 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
+<programme start="20261225100000 +0000" stop="20261225102200 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
     <title lang="en">Weird But True</title>
     <desc lang="en">Children Discovering the strangest, most surprising, and amusing facts about animals, nature, and everyday life, and gain unexpected insights that allow the audience to see the world from a completely different perspective.</desc>
     <category lang="en">Documentary</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
   </programme>
-<programme start="20261225102100 +0000" stop="20261225104500 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
+<programme start="20261225102200 +0000" stop="20261225104500 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
     <title lang="en">Weird But True</title>
     <desc lang="en">Children Discovering the strangest, most surprising, and amusing facts about animals, nature, and everyday life, and gain unexpected insights that allow the audience to see the world from a completely different perspective.</desc>
     <category lang="en">Documentary</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
   </programme>
 <programme start="20261225104500 +0000" stop="20261225113000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
-    <title lang="en">Lost Cities With Albert Lin</title>
-    <desc lang="en">Albert Lin, an explorer, cooperates with hi-tech archaeologists to discover beneath-the-earth worlds by using advanced technologies and 3D scanning, re-creating past stories and uncovering numerous mysteries. Mike Slee.</desc>
-    <date>2019</date>
-    <category lang="en">Culture</category>
-    <category lang="en">History</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6194.svg" />
+    <title lang="en">Savage Kingdom</title>
+    <desc lang="en">In an instinctive struggle for survival, the predators of the animal kingdom battle among themselves to assert their authority over the wilds and ensure a way to survive in a land of scarce resources. Charles Dance.</desc>
+    <date>2016</date>
+    <category lang="en">Documentary</category>
+    <category lang="en">Nature</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
   </programme>
 <programme start="20261225113000 +0000" stop="20261225121500 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
-    <title lang="en">Rome Underground</title>
-    <desc lang="en">Investigation During excavation for a new metro line in historic Rome, workers uncover ancient secrets, inspiring archaeologists and explorers to reveal their beauty and mystery to the world.</desc>
+    <title lang="en">OceanXplorers</title>
+    <desc lang="en">Sciences An exciting and risky adventure aboard a scientific research ship, which explores the secrets of the stations, especially those that no one knows about.</desc>
     <category lang="en">Documentary</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
   </programme>
 <programme start="20261225121500 +0000" stop="20261225130000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
-    <title lang="en">Egypt's Sun King</title>
-    <desc lang="en">History A team of archaeologists sets out to discover new tombs in the Valley of the Kings, unearthing a body from Tutankhamun's tomb, and nearby, another astonishing discovery no one expected.</desc>
+    <title lang="en">Ocean Wreck Investigation</title>
+    <desc lang="en">With the latest technologies, marine experts, investigators, and archaeologists dig deeper into the seas, searching for shipwrecks to tell the stories of many disasters. Rod Macdonald, Raj Ghatak.</desc>
+    <date>2021</date>
     <category lang="en">Culture</category>
+    <category lang="en">History</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6194.svg" />
   </programme>
 <programme start="20261225130000 +0000" stop="20261225134500 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
-    <title lang="en">Lost Treasures Of Egypt</title>
-    <desc lang="en">History Egypt's ancient history still hides thousands of secrets that have yet to be discovered. An enthusiastic team of Egyptologists and archaeologists heads to Egypt on a quest to peel the layers of mystery from this astounding civilization.</desc>
-    <category lang="en">Culture</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-219615.jpg" />
+    <title lang="en">Europe's Wild Marvels</title>
+    <desc lang="en">Animals A breathtaking journey across Europe's wild landscapes, from the Arctic to the Mediterranean, to discover extraordinary wildlife and breathtaking natural wonders.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
   </programme>
 <programme start="20261225134500 +0000" stop="20261225143000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
     <title lang="en">Europe's Great Wilderness</title>
@@ -323,42 +135,46 @@
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
   </programme>
 <programme start="20261225143000 +0000" stop="20261225151500 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
-    <title lang="en">Colosseum</title>
-    <desc lang="en">Since its construction, the Colosseum has stood as a witness to the grandeur of the Roman Empire, echoing tales of emperors and gladiators until the Empire's fall. Josh Taylor, Ian Beattie.</desc>
-    <date>2022</date>
-    <category lang="en">Documentary</category>
-    <category lang="en">Action</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
-  </programme>
-<programme start="20261225151500 +0000" stop="20261225161600 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
-    <title lang="en">Everest: The Greatest Mystery</title>
-    <desc lang="en">Nature To understand how much climate change affects mountains, some professional experts determine to go on a mission to Everest. They try to find the answer to their confusing questions while exploring the mountain system.</desc>
+    <title lang="en">Ultimate Space Telescope</title>
+    <desc lang="en">Sciences By capturing incredibly detailed and high-resolution images of distant celestial objects, NASA's new Nova telescope is enabling scientists to make groundbreaking discoveries.</desc>
     <category lang="en">Documentary</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
   </programme>
-<programme start="20261225161600 +0000" stop="20261225170500 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
+<programme start="20261225151500 +0000" stop="20261225160000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
+    <title lang="en">Kingdom Of The Mummies</title>
+    <desc lang="en">History Led by Dr. Ramadan Hussein, archaeologists uncovered an intact burial complex beneath Egypt's oldest pyramids, revealing the world's earliest known Egyptian funeral parlour and reshaping views of mummification.</desc>
+    <category lang="en">Culture</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6194.svg" />
+  </programme>
+<programme start="20261225160000 +0000" stop="20261225170000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
     <title lang="en">Alaska Animal Rescue</title>
     <desc lang="en">Technology An inspiring, spectacular story of the Alaskan animal caretakers and vets who protect animals and save their lives. They always put themselves at risk and face many challenges to offer those poor animals safe life.</desc>
     <category lang="en">Documentary</category>
     <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-1779032.jpg" />
   </programme>
-<programme start="20261225170500 +0000" stop="20261225180000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
+<programme start="20261225170000 +0000" stop="20261225180000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
     <title lang="en">Lost Treasures Of Egypt</title>
     <desc lang="en">History Egypt's ancient history still hides thousands of secrets that have yet to be discovered. An enthusiastic team of Egyptologists and archaeologists heads to Egypt on a quest to peel the layers of mystery from this astounding civilization.</desc>
     <category lang="en">Culture</category>
     <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-219615.jpg" />
   </programme>
-<programme start="20261225180000 +0000" stop="20261225190000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
-    <title lang="en">Alaska Animal Rescue</title>
-    <desc lang="en">Technology An inspiring, spectacular story of the Alaskan animal caretakers and vets who protect animals and save their lives. They always put themselves at risk and face many challenges to offer those poor animals safe life.</desc>
-    <category lang="en">Documentary</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-1779032.jpg" />
+<programme start="20261225180000 +0000" stop="20261225184900 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
+    <title lang="en">Epcot Becoming: Inside The Transformation</title>
+    <desc lang="en">History The Walt Disney World Resort team decides to reconstruct the iconic historic theme park in a way that would be suitable for future generations.</desc>
+    <category lang="en">Culture</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6194.svg" />
   </programme>
-<programme start="20261225190000 +0000" stop="20261225200000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
+<programme start="20261225184900 +0000" stop="20261225193700 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
     <title lang="en">Trafficked With Mariana Van Zeller</title>
     <desc lang="en">Thriller Investigative journalist Mariana van Zeller embarks on a dangerous mission to discover the global underworld. She risks her life and meets the smugglers and the black-market leaders.</desc>
     <category lang="en">Documentary</category>
     <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-1206959.jpg" />
+  </programme>
+<programme start="20261225193700 +0000" stop="20261225200000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
+    <title lang="en">The Incredible Pol Farm</title>
+    <desc lang="en">Nature Three generations of the Pol family join forces to grow their empire and tackle their biggest challenge yet: building a working family farm from 350 acres of wild land.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
   </programme>
 <programme start="20261225200000 +0000" stop="20261225204500 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
     <title lang="en">Alaska Animal Rescue</title>
@@ -373,10 +189,10 @@
     <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-219615.jpg" />
   </programme>
 <programme start="20261225213000 +0000" stop="20261225221500 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
-    <title lang="en">Alaska Animal Rescue</title>
-    <desc lang="en">Technology An inspiring, spectacular story of the Alaskan animal caretakers and vets who protect animals and save their lives. They always put themselves at risk and face many challenges to offer those poor animals safe life.</desc>
-    <category lang="en">Documentary</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-1779032.jpg" />
+    <title lang="en">Epcot Becoming: Inside The Transformation</title>
+    <desc lang="en">History The Walt Disney World Resort team decides to reconstruct the iconic historic theme park in a way that would be suitable for future generations.</desc>
+    <category lang="en">Culture</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6194.svg" />
   </programme>
 <programme start="20261225221500 +0000" stop="20261225230000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
     <title lang="en">Trafficked With Mariana Van Zeller</title>
@@ -385,17 +201,17 @@
     <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-1206959.jpg" />
   </programme>
 <programme start="20261225230000 +0000" stop="20261225234500 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
-    <title lang="en">Top Guns: The Next Generation</title>
-    <desc lang="en">Technology A story of a new generation of U.S. Navy and Marine Corps student pilots navigating the grueling final phase of elite strike fighter training, facing brutal aerial drills in pursuit of the coveted wings of gold.</desc>
-    <category lang="en">Documentary</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+    <title lang="en">Apocalypse: Hitler Takes On The West</title>
+    <desc lang="en">, German troops launched a sweeping invasion of Western Europe, an event that unfolded against a backdrop of intense fear and uncertainty that many at the time interpreted as the beginning of an apocalyptic collapse.</desc>
+    <date>1940</date>
+    <category lang="en">Culture</category>
+    <category lang="en">History On May 10th</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6194.svg" />
   </programme>
 <programme start="20261225234500 +0000" stop="20261226003000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
-    <title lang="en">Ultimate Survival Alaska</title>
-    <desc lang="en">-mile journey to take the ultimate test of survival across one of the most brutal arctic conditions. It's an epic competition series where the only prize is survival.</desc>
-    <date>3000</date>
+    <title lang="en">World's Deadliest Compilations</title>
+    <desc lang="en">Nature Nature has awe-inspiring, deadly creatures. National Geographic's team reveals the planet's most dangerous animals, from great white sharks and lions to venomous cobras and spiders.</desc>
     <category lang="en">Documentary</category>
-    <category lang="en">Nature Eight tough outdoor adventurers on a</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
   </programme>
 <programme start="20261226003000 +0000" stop="20261226011500 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
@@ -422,7 +238,7 @@
     <title lang="en">When Sharks Attack</title>
     <desc lang="en">Travels Roaming all over the globe to study the reasons for the increased shark attacks over the last 50 years, because those fearsome creatures don't attack for no reason.</desc>
     <category lang="en">Documentary</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-780276.jpg" />
   </programme>
 <programme start="20261226033000 +0000" stop="20261226041500 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
     <title lang="en">Lost Cities With Albert Lin</title>
@@ -438,7 +254,7 @@
     <date>2022</date>
     <category lang="en">Documentary</category>
     <category lang="en">Travels</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-517876.jpg" />
   </programme>
 <programme start="20261226050000 +0000" stop="20261226054500 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
     <title lang="en">Ultimate Survival Alaska</title>
@@ -460,25 +276,25 @@
     <title lang="en">Alaska Animal Rescue</title>
     <desc lang="en">Technology An inspiring, spectacular story of the Alaskan animal caretakers and vets who protect animals and save their lives. They always put themselves at risk and face many challenges to offer those poor animals safe life.</desc>
     <category lang="en">Documentary</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-1779032.jpg" />
   </programme>
 <programme start="20261226070000 +0000" stop="20261226074500 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
     <title lang="en">Lost Treasures Of Egypt</title>
     <desc lang="en">History Egypt's ancient history still hides thousands of secrets that have yet to be discovered. An enthusiastic team of Egyptologists and archaeologists heads to Egypt on a quest to peel the layers of mystery from this astounding civilization.</desc>
     <category lang="en">Culture</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6194.svg" />
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-219615.jpg" />
   </programme>
 <programme start="20261226074500 +0000" stop="20261226083000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
     <title lang="en">Alaska Animal Rescue</title>
     <desc lang="en">Technology An inspiring, spectacular story of the Alaskan animal caretakers and vets who protect animals and save their lives. They always put themselves at risk and face many challenges to offer those poor animals safe life.</desc>
     <category lang="en">Documentary</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-1779032.jpg" />
   </programme>
 <programme start="20261226083000 +0000" stop="20261226091500 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
     <title lang="en">When Sharks Attack</title>
     <desc lang="en">Travels Roaming all over the globe to study the reasons for the increased shark attacks over the last 50 years, because those fearsome creatures don't attack for no reason.</desc>
     <category lang="en">Documentary</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-780276.jpg" />
   </programme>
 <programme start="20261226091500 +0000" stop="20261226100000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
     <title lang="en">Lost Cities With Albert Lin</title>
@@ -504,7 +320,7 @@
     <title lang="en">Gordon Ramsay: Uncharted</title>
     <desc lang="en">Travels Chef Gordon Ramsay's passion for food and cooking drives him to travel the globe to discover new ingredients, dishes, and experience how to cook them with local cooks. Gordon Ramsay.</desc>
     <category lang="en">Documentary</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-441681.jpg" />
   </programme>
 <programme start="20261226121500 +0000" stop="20261226130000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
     <title lang="en">Ocean Wreck Investigation</title>
@@ -518,13 +334,13 @@
     <title lang="en">Alaska Animal Rescue</title>
     <desc lang="en">Technology An inspiring, spectacular story of the Alaskan animal caretakers and vets who protect animals and save their lives. They always put themselves at risk and face many challenges to offer those poor animals safe life.</desc>
     <category lang="en">Documentary</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-1779032.jpg" />
   </programme>
 <programme start="20261226134500 +0000" stop="20261226143000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
     <title lang="en">When Sharks Attack</title>
     <desc lang="en">Travels Roaming all over the globe to study the reasons for the increased shark attacks over the last 50 years, because those fearsome creatures don't attack for no reason.</desc>
     <category lang="en">Documentary</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-780276.jpg" />
   </programme>
 <programme start="20261226143000 +0000" stop="20261226151500 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
     <title lang="en">Lost Cities With Albert Lin</title>
@@ -540,13 +356,13 @@
     <date>2022</date>
     <category lang="en">Documentary</category>
     <category lang="en">Travels</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-517876.jpg" />
   </programme>
 <programme start="20261226160000 +0000" stop="20261226170000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
     <title lang="en">Dog: Impossible</title>
     <desc lang="en">People Because of his belief that no dog is bad, the dog behaviour specialist Matt Beisner follows suitable great standards in training dogs and deepening their relationship with their owners to live happily and enjoy their friendship without struggling.</desc>
     <category lang="en">Documentary</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-1983008.jpg" />
   </programme>
 <programme start="20261226170000 +0000" stop="20261226180000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
     <title lang="en">Rocky Mountain Railroad</title>
@@ -570,7 +386,7 @@
     <title lang="en">Dog: Impossible</title>
     <desc lang="en">People Because of his belief that no dog is bad, the dog behaviour specialist Matt Beisner follows suitable great standards in training dogs and deepening their relationship with their owners to live happily and enjoy their friendship without struggling.</desc>
     <category lang="en">Documentary</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-1983008.jpg" />
   </programme>
 <programme start="20261226204500 +0000" stop="20261226213000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
     <title lang="en">Rocky Mountain Railroad</title>
@@ -608,7 +424,7 @@
     <title lang="en">Dr. Oakley, Yukon Vet</title>
     <desc lang="en">Animals Dr. Oakley is the only veterinarian in her Yukon region, treating everything from pets and livestock to wild and endangered animals. She balances this demanding career with being a wife and mother of three girls.</desc>
     <category lang="en">Documentary</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-2157904.jpg" />
   </programme>
 <programme start="20261227011500 +0000" stop="20261227020000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
     <title lang="en">Inside Melbourne Airport</title>
@@ -620,7 +436,7 @@
     <title lang="en">Life Below Zero: First Alaskans</title>
     <desc lang="en">Nature The Alaskans have been struggling throughout the years to maintain their lifestyle and guarantee their existence for thousands of decades.</desc>
     <category lang="en">Documentary</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-409730.jpg" />
   </programme>
 <programme start="20261227024500 +0000" stop="20261227033000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
     <title lang="en">When Sharks Attack</title>
@@ -793,6 +609,220 @@
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
   </programme>
 <programme start="20261227234500 +0000" stop="20261228003100 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
+    <title lang="en">Great Migrations</title>
+    <desc lang="en">Animals Narration of the powerful stories of Earth's species, focusing on their incredible migrations, which reveal the vital role each species plays in maintaining ecological balance.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+<programme start="20261228003100 +0000" stop="20261228011500 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
+    <title lang="en">Wild Argentina</title>
+    <desc lang="en">Nature A spectacular journey in South America to learn more about the lovely, unique animals there. These countries are distinguished by their wide variety of amazing creatures that try to adapt to the harsh environment.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+<programme start="20261228011500 +0000" stop="20261228020000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
+    <title lang="en">Ancient China From Above</title>
+    <desc lang="en">History Dr. Allan Maca uses satellites and technology to explore the secrets behind the construction of The Great Wall of China, providing unprecedented views of historical buildings.</desc>
+    <category lang="en">Culture</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6194.svg" />
+  </programme>
+<programme start="20261228020000 +0000" stop="20261228024500 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
+    <title lang="en">Europe From Above</title>
+    <desc lang="en">Nature An unprecedented, fascinating aerial journey in Europe to enjoy different sightseeing and landscapes and learn more about other cultures, traditions, and the latest developments in each European country.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+<programme start="20261228024500 +0000" stop="20261228033000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
+    <title lang="en">Hunter Vs. Hunted</title>
+    <desc lang="en">Nature Following the most mysterious killing stories, which even experts cannot solve. While hunters seek to set the trap to the animals, they've become the prey for them and many dead bodies are found with terrible injuries.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+<programme start="20261228033000 +0000" stop="20261228041500 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
+    <title lang="en">Gordon Ramsay: Uncharted</title>
+    <desc lang="en">Travels Chef Gordon Ramsay's passion for food and cooking drives him to travel the globe to discover new ingredients, dishes, and experience how to cook them with local cooks. Gordon Ramsay.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+<programme start="20261228041500 +0000" stop="20261228050000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
+    <title lang="en">Ocean Wreck Investigation</title>
+    <desc lang="en">With the latest technologies, marine experts, investigators, and archaeologists dig deeper into the seas, searching for shipwrecks to tell the stories of many disasters. Rod Macdonald, Raj Ghatak.</desc>
+    <date>2021</date>
+    <category lang="en">Culture</category>
+    <category lang="en">History</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6194.svg" />
+  </programme>
+<programme start="20261228050000 +0000" stop="20261228054900 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
+    <title lang="en">Great Migrations</title>
+    <desc lang="en">Animals Narration of the powerful stories of Earth's species, focusing on their incredible migrations, which reveal the vital role each species plays in maintaining ecological balance.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+<programme start="20261228054900 +0000" stop="20261228061500 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
+    <title lang="en">The Incredible Pol Farm</title>
+    <desc lang="en">Nature Three generations of the Pol family join forces to grow their empire and tackle their biggest challenge yet: building a working family farm from 350 acres of wild land.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+<programme start="20261228061500 +0000" stop="20261228070000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
+    <title lang="en">Kingdom Of The Polar Bears</title>
+    <desc lang="en">Animals Veteran polar bear guide Dennis Compayre offers a unique window into the lives of a polar bear mother and her newborn cubs as they emerge from their den and face the environmental challenges of the Arctic.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+<programme start="20261228070000 +0000" stop="20261228074500 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
+    <title lang="en">Rocky Mountain Railroad</title>
+    <desc lang="en">Nature Despite modern engineering advances, the job of freight and passenger train workers in Canada is highly challenging, as they work under the threat of natural surroundings, such as avalanches, rockfalls, and wild animals.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+<programme start="20261228074500 +0000" stop="20261228083000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
+    <title lang="en">Defending Europe</title>
+    <desc lang="en">History A millennium of history that reveals the forgotten strategies and fortifications that shaped Europe's borders. Often overlooked, these stories and structures played a crucial role in shaping nations and their quest for security.</desc>
+    <category lang="en">Culture</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6194.svg" />
+  </programme>
+<programme start="20261228083000 +0000" stop="20261228091500 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
+    <title lang="en">Hunter Vs. Hunted</title>
+    <desc lang="en">Nature Following the most mysterious killing stories, which even experts cannot solve. While hunters seek to set the trap to the animals, they've become the prey for them and many dead bodies are found with terrible injuries.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+<programme start="20261228091500 +0000" stop="20261228100000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
+    <title lang="en">Gordon Ramsay: Uncharted</title>
+    <desc lang="en">Travels Chef Gordon Ramsay's passion for food and cooking drives him to travel the globe to discover new ingredients, dishes, and experience how to cook them with local cooks. Gordon Ramsay.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+<programme start="20261228100000 +0000" stop="20261228104500 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
+    <title lang="en">Ocean Wreck Investigation</title>
+    <desc lang="en">With the latest technologies, marine experts, investigators, and archaeologists dig deeper into the seas, searching for shipwrecks to tell the stories of many disasters. Rod Macdonald, Raj Ghatak.</desc>
+    <date>2021</date>
+    <category lang="en">Culture</category>
+    <category lang="en">History</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6194.svg" />
+  </programme>
+<programme start="20261228104500 +0000" stop="20261228113000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
+    <title lang="en">Wild Argentina</title>
+    <desc lang="en">Nature A spectacular journey in South America to learn more about the lovely, unique animals there. These countries are distinguished by their wide variety of amazing creatures that try to adapt to the harsh environment.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+<programme start="20261228113000 +0000" stop="20261228121500 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
+    <title lang="en">Ancient China From Above</title>
+    <desc lang="en">History Dr. Allan Maca uses satellites and technology to explore the secrets behind the construction of The Great Wall of China, providing unprecedented views of historical buildings.</desc>
+    <category lang="en">Culture</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6194.svg" />
+  </programme>
+<programme start="20261228121500 +0000" stop="20261228130000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
+    <title lang="en">Europe From Above</title>
+    <desc lang="en">Nature An unprecedented, fascinating aerial journey in Europe to enjoy different sightseeing and landscapes and learn more about other cultures, traditions, and the latest developments in each European country.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+<programme start="20261228130000 +0000" stop="20261228134500 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
+    <title lang="en">Kingdom Of The Polar Bears</title>
+    <desc lang="en">Animals Veteran polar bear guide Dennis Compayre offers a unique window into the lives of a polar bear mother and her newborn cubs as they emerge from their den and face the environmental challenges of the Arctic.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+<programme start="20261228134500 +0000" stop="20261228143000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
+    <title lang="en">Hunter Vs. Hunted</title>
+    <desc lang="en">Nature Following the most mysterious killing stories, which even experts cannot solve. While hunters seek to set the trap to the animals, they've become the prey for them and many dead bodies are found with terrible injuries.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+<programme start="20261228143000 +0000" stop="20261228145200 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
+    <title lang="en">Weird But True</title>
+    <desc lang="en">Children Discovering the strangest, most surprising, and amusing facts about animals, nature, and everyday life, and gain unexpected insights that allow the audience to see the world from a completely different perspective.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+<programme start="20261228145200 +0000" stop="20261228151300 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
+    <title lang="en">Weird But True</title>
+    <desc lang="en">Children Discovering the strangest, most surprising, and amusing facts about animals, nature, and everyday life, and gain unexpected insights that allow the audience to see the world from a completely different perspective.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+<programme start="20261228151300 +0000" stop="20261228160000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
+    <title lang="en">Ocean Wreck Investigation</title>
+    <desc lang="en">With the latest technologies, marine experts, investigators, and archaeologists dig deeper into the seas, searching for shipwrecks to tell the stories of many disasters. Rod Macdonald, Raj Ghatak.</desc>
+    <date>2021</date>
+    <category lang="en">Culture</category>
+    <category lang="en">History</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6194.svg" />
+  </programme>
+<programme start="20261228160000 +0000" stop="20261228164200 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
+    <title lang="en">Dr. Oakley, Yukon Vet</title>
+    <desc lang="en">Animals Dr. Oakley is the only veterinarian in her Yukon region, treating everything from pets and livestock to wild and endangered animals. She balances this demanding career with being a wife and mother of three girls.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+<programme start="20261228164200 +0000" stop="20261228170500 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
+    <title lang="en">The Incredible Pol Farm</title>
+    <desc lang="en">Nature Three generations of the Pol family join forces to grow their empire and tackle their biggest challenge yet: building a working family farm from 350 acres of wild land.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+<programme start="20261228170500 +0000" stop="20261228180000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
+    <title lang="en">Best Of The World With Antoni Porowski</title>
+    <desc lang="en">Travels From the streets of Paris to the heart of Mexico City, and from London's neighborhoods to New York's vibrant corners, Antoni Porowski embarks on a journey to find the perfect blend of food, culture, and adventure.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+<programme start="20261228180000 +0000" stop="20261228185000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
+    <title lang="en">Day Of The Dragon</title>
+    <desc lang="en">Animals Being the world's largest dragon on Rinca Island is no easy feat, as intense competition for food and territory, combined with the growing challenges of a warming planet, makes survival a constant daily struggle.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+<programme start="20261228185000 +0000" stop="20261228193400 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
+    <title lang="en">Pirates: Behind The Legends</title>
+    <desc lang="en">Between history and myths, an exploration of the lives of various pirates, from legendary John Ward to English explorer Francis Drakes. Pirates in the eyes of their enemies and heroes to their comrades.</desc>
+    <date>2024</date>
+    <category lang="en">Culture</category>
+    <category lang="en">History</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6194.svg" />
+  </programme>
+<programme start="20261228193400 +0000" stop="20261228200000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
+    <title lang="en">The Incredible Pol Farm</title>
+    <desc lang="en">Nature Three generations of the Pol family join forces to grow their empire and tackle their biggest challenge yet: building a working family farm from 350 acres of wild land.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+<programme start="20261228200000 +0000" stop="20261228204500 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
+    <title lang="en">Dr. Oakley, Yukon Vet</title>
+    <desc lang="en">Animals Dr. Oakley is the only veterinarian in her Yukon region, treating everything from pets and livestock to wild and endangered animals. She balances this demanding career with being a wife and mother of three girls.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+<programme start="20261228204500 +0000" stop="20261228213000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
+    <title lang="en">Best Of The World With Antoni Porowski</title>
+    <desc lang="en">Travels From the streets of Paris to the heart of Mexico City, and from London's neighborhoods to New York's vibrant corners, Antoni Porowski embarks on a journey to find the perfect blend of food, culture, and adventure.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+<programme start="20261228213000 +0000" stop="20261228221500 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
+    <title lang="en">Day Of The Dragon</title>
+    <desc lang="en">Animals Being the world's largest dragon on Rinca Island is no easy feat, as intense competition for food and territory, combined with the growing challenges of a warming planet, makes survival a constant daily struggle.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+<programme start="20261228221500 +0000" stop="20261228230000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
+    <title lang="en">Pirates: Behind The Legends</title>
+    <desc lang="en">Between history and myths, an exploration of the lives of various pirates, from legendary John Ward to English explorer Francis Drakes. Pirates in the eyes of their enemies and heroes to their comrades.</desc>
+    <date>2024</date>
+    <category lang="en">Culture</category>
+    <category lang="en">History</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6194.svg" />
+  </programme>
+<programme start="20261228230000 +0000" stop="20261228234500 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
+    <title lang="en">Top Guns: The Next Generation</title>
+    <desc lang="en">Technology A story of a new generation of U.S. Navy and Marine Corps student pilots navigating the grueling final phase of elite strike fighter training, facing brutal aerial drills in pursuit of the coveted wings of gold.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+<programme start="20261228234500 +0000" stop="20261229003000 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
     <title lang="en">Great Migrations</title>
     <desc lang="en">Animals Narration of the powerful stories of Earth's species, focusing on their incredible migrations, which reveal the vital role each species plays in maintaining ecological balance.</desc>
     <category lang="en">Documentary</category>
